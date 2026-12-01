@@ -6,6 +6,7 @@
 
 ## 강의 목록
 
+- [스프링 ApplicationContext 계층으로 공통 빈과 모듈별 빈 관리하기](lessons/2026-12-01_spring-application-context-hierarchy/README.md) · Java 21 · Spring Framework 6.2.19
 - [자바 Instant와 ZonedDateTime으로 시간대와 서머타임 다루기](lessons/2026-11-29_java-zoned-datetime-dst/README.md) · Java 21
 - [자바 TreeMap과 NavigableMap의 동작 원리와 범위 검색](lessons/2026-11-28_java-treemap-navigablemap/README.md) · Java 21
 - [스트랭글러 피그 패턴으로 기존 기능을 점진적으로 교체하기](lessons/2026-11-27_strangler-fig-pattern/README.md) · Java 17 · Spring Boot 3.5.8
