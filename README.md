@@ -6,6 +6,7 @@
 
 ## 강의 목록
 
+- [자바 배열과 제네릭의 타입 규칙](lessons/2026-12-01_java-array-covariance-and-generic-invariance/README.md) · Java 21
 - [스프링 ApplicationContext 계층으로 공통 빈과 모듈별 빈 관리하기](lessons/2026-12-01_spring-application-context-hierarchy/README.md) · Java 21 · Spring Framework 6.2.19
 - [자바 Instant와 ZonedDateTime으로 시간대와 서머타임 다루기](lessons/2026-11-29_java-zoned-datetime-dst/README.md) · Java 21
 - [자바 TreeMap과 NavigableMap의 동작 원리와 범위 검색](lessons/2026-11-28_java-treemap-navigablemap/README.md) · Java 21
