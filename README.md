@@ -6,6 +6,7 @@
 
 ## 강의 목록
 
+- [슬라이딩 윈도로 연속 구간의 합과 길이 구하기](lessons/2026-12-03_sliding-window-contiguous-ranges/README.md) · Java 17
 - [자바 배열과 제네릭의 타입 규칙](lessons/2026-12-01_java-array-covariance-and-generic-invariance/README.md) · Java 21
 - [스프링 ApplicationContext 계층으로 공통 빈과 모듈별 빈 관리하기](lessons/2026-12-01_spring-application-context-hierarchy/README.md) · Java 21 · Spring Framework 6.2.19
 - [자바 Instant와 ZonedDateTime으로 시간대와 서머타임 다루기](lessons/2026-11-29_java-zoned-datetime-dst/README.md) · Java 21
