@@ -6,6 +6,7 @@
 
 ## 강의 목록
 
+- [자바 List.subList와 리스트 뷰의 동작 원리](lessons/2026-12-05_java-sublist-views/README.md) · Java 21
 - [자바 BitSet의 동작 원리와 좌석 조건 검색](lessons/2026-12-04_java-bitset-seat-selection/README.md) · Java 17
 - [슬라이딩 윈도로 연속 구간의 합과 길이 구하기](lessons/2026-12-03_sliding-window-contiguous-ranges/README.md) · Java 17
 - [자바 배열과 제네릭의 타입 규칙](lessons/2026-12-01_java-array-covariance-and-generic-invariance/README.md) · Java 21
