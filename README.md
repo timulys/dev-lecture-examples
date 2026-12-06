@@ -6,6 +6,7 @@
 
 ## 강의 목록
 
+- [BFF 패턴으로 모바일과 웹 API 응답 나누기](lessons/2026-12-06_backend-for-frontend/README.md) · Java 17 · Spring Boot 3.5.9
 - [자바 List.subList와 리스트 뷰의 동작 원리](lessons/2026-12-05_java-sublist-views/README.md) · Java 21
 - [자바 BitSet의 동작 원리와 좌석 조건 검색](lessons/2026-12-04_java-bitset-seat-selection/README.md) · Java 17
 - [슬라이딩 윈도로 연속 구간의 합과 길이 구하기](lessons/2026-12-03_sliding-window-contiguous-ranges/README.md) · Java 17
