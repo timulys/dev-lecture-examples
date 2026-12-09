@@ -6,6 +6,7 @@
 
 ## 강의 목록
 
+- [JWKS로 JWT 서명을 검증하고 키를 교체하는 원리](lessons/2026-12-09_jwks-jwt-signature-verification/README.md) · Java 17 · Spring Boot 3.5.16
 - [추상 팩토리 패턴으로 보고서 형식별 구성 요소 묶기](lessons/2026-12-08_abstract-factory-report-formats/README.md) · Java 17
 - [BFF 패턴으로 모바일과 웹 API 응답 나누기](lessons/2026-12-06_backend-for-frontend/README.md) · Java 17 · Spring Boot 3.5.9
 - [자바 List.subList와 리스트 뷰의 동작 원리](lessons/2026-12-05_java-sublist-views/README.md) · Java 21
