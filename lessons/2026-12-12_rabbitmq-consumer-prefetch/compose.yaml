@@ -1,0 +1,14 @@
+name: dev-ppt-rabbitmq-prefetch
+services:
+  broker:
+    image: rabbitmq:4.2.5-alpine
+    ports:
+      - "127.0.0.1:${RABBITMQ_LESSON_PORT:-5678}:5672"
+    environment:
+      RABBITMQ_DEFAULT_USER: lesson
+      RABBITMQ_DEFAULT_PASS: lesson-local
+    healthcheck:
+      test: ["CMD", "rabbitmq-diagnostics", "-q", "check_port_connectivity"]
+      interval: 3s
+      timeout: 5s
+      retries: 15
