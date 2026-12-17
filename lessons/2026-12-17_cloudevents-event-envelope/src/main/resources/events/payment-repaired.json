@@ -1,0 +1,7 @@
+{
+  "specversion": "1.0",
+  "id": "evt-2",
+  "source": "/payments",
+  "type": "shop.payment.completed",
+  "data": { "paymentId": "P-43", "amount": 8000 }
+}

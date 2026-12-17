@@ -1,0 +1,7 @@
+{
+  "specversion": "1.0",
+  "id": "evt-1",
+  "source": "/orders",
+  "type": "shop.order.created",
+  "data": { "orderId": "O-42" }
+}
