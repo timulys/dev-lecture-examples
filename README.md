@@ -6,6 +6,7 @@
 
 ## 강의 목록
 
+- [스프링 로그에 요청 ID를 붙여 오류가 난 요청 찾기](lessons/2026-12-26_spring-request-log-mdc/README.md) · Java 17 · Spring Boot 3.5.16 · Zipkin 3.5.1
 - [Redis Streams에서 완료 확인이 끊긴 작업 다시 가져오기](lessons/2026-12-20_redis-streams-pending-recovery/README.md) · Java 17 · Redis 7.4.7
 - [RabbitMQ Prefetch로 작업자에게 보낼 메시지 수 조절하기](lessons/2026-12-12_rabbitmq-consumer-prefetch/README.md) · Java 17 · RabbitMQ 4.2.5
 - [AWS KMS 봉투 암호화로 파일과 데이터 키를 보호하는 원리](lessons/2026-12-11_aws-kms-envelope-encryption/README.md) · Java 17 · AWS SDK 2.60.4
