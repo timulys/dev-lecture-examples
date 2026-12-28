@@ -6,6 +6,7 @@
 
 ## 강의 목록
 
+- [URL 퍼센트 인코딩으로 검색어의 공백과 플러스 기호 전달하기](lessons/2026-12-28_url-percent-encoding-query-parameters/README.md) · Java 17 · Spring Boot 3.5.16
 - [스프링 로그에 요청 ID를 붙여 오류가 난 요청 찾기](lessons/2026-12-26_spring-request-log-mdc/README.md) · Java 17 · Spring Boot 3.5.16 · Zipkin 3.5.1
 - [Redis Streams에서 완료 확인이 끊긴 작업 다시 가져오기](lessons/2026-12-20_redis-streams-pending-recovery/README.md) · Java 17 · Redis 7.4.7
 - [RabbitMQ Prefetch로 작업자에게 보낼 메시지 수 조절하기](lessons/2026-12-12_rabbitmq-consumer-prefetch/README.md) · Java 17 · RabbitMQ 4.2.5
