@@ -1,0 +1,4 @@
+order_id,region,status,units
+101,east,SHIPPED,2
+102,west,SHIPPED,4
+103,east,CANCELLED,9
